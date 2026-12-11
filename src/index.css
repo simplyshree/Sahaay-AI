@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@custom-variant high-contrast (&:where(.high-contrast, .high-contrast *));
+
+:root {
+  --bg-canvas: #ffffff;
+  --bg-subtle: #f4f8fd;
+  --bg-soft-blue: #eaf2ff;
+  --bg-amber-soft: #fff8eb;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --border-hairline: #d4e2f4;
+  --border-strong: #93b4e4;
+  --accent-primary: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-text: #ffffff;
+  --focus-ring: #1d4ed8;
+}
+
+.high-contrast {
+  --bg-canvas: #ffffff;
+  --bg-subtle: #f0f6ff;
+  --bg-soft-blue: #dbeafe;
+  --bg-amber-soft: #fef3c7;
+  --text-primary: #000000;
+  --text-secondary: #000000;
+  --text-muted: #111827;
+  --border-hairline: #000000;
+  --border-strong: #000000;
+  --accent-primary: #002e8a;
+  --accent-hover: #001f60;
+  --accent-text: #ffffff;
+  --focus-ring: #000000;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+html[data-font-scale="large"] {
+  font-size: 18.5px;
+}
+
+html[data-font-scale="xlarge"] {
+  font-size: 21px;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: "Public Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+*:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

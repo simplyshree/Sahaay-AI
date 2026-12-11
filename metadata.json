@@ -1,0 +1,6 @@
+{
+  "name": "Sahaay AI",
+  "description": "Accessible multilingual healthcare document understanding and informational assistant for patients, senior citizens, and people with disabilities in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
